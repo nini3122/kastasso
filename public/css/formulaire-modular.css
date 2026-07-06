@@ -1,0 +1,10 @@
+/* ==========================================================================
+   FORMULAIRE-MODULAR.CSS - Point d'entrée
+   Imports the main form styles from formulaires.css
+
+   Note: The ./forms/ subdirectory modular architecture was planned but
+   never created. This file redirects to the monolithic formulaires.css
+   which contains all form styles.
+   ========================================================================== */
+
+@import url('./formulaires.css');

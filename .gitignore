@@ -1,0 +1,40 @@
+# Fichiers de configuration sensibles
+.env
+*.env.local
+*.env.*.local
+!.env.example
+
+# Secrets Docker (nouveau)
+secrets/
+
+# Dependances
+/vendor/
+
+# Fichiers uploades par les utilisateurs
+/public/uploads/*
+!/public/uploads/.gitkeep
+/uploads/adhesions/*
+/uploads/templates/*
+
+# Logs
+*.log
+/logs/
+
+# Cache
+/cache/
+*.cache
+
+# IDE et editeurs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Systeme
+.DS_Store
+Thumbs.db
+
+# Fichiers de build
+/node_modules/
+/.dist/
